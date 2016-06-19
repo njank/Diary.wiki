@@ -1,7 +1,7 @@
 ### Download
 **[Jar File](https://github.com/njank/Diary/raw/master/dist/Diary.jar)**
 
-**[Executable](https://github.com/njank/Diary/raw/master/bin/Diary.exe)**
+[Executable](https://github.com/njank/Diary/raw/master/bin/Diary.exe)
 
 [Source Code](https://github.com/njank/Diary/)
 
