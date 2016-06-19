@@ -1,4 +1,3 @@
-## Diary
 ### Download
 **[Jar File](https://github.com/njank/Diary/raw/master/dist/Diary.jar)**
 
