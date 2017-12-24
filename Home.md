@@ -6,7 +6,7 @@
 [Source Code](https://github.com/njank/Diary/)
 
 ### Usage
-![usage](http://njank.at/projects/diary-show.png)(http://njank.at/assets/images/diary-show.png)
+![usage](http://njank.at/projects/diary-show.png)(http://njank.at/projects/diary-show.png)
 
 1. Create an account
 
